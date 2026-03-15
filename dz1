@@ -1,0 +1,26 @@
+import colorama
+from colorama import Fore, Back, Style
+
+# запуск colorama
+colorama.init()
+
+print("Интроспекция библиотеки colorama")
+
+# смотрим атрибуты библиотеки
+print("\nАтрибуты библиотеки:")
+print(dir(colorama))
+
+print("\nПример работы цветов:")
+
+print(Fore.RED + "Красный текст")
+print(Fore.GREEN + "Зеленый текст")
+print(Back.YELLOW + "Желтый фон")
+print(Style.BRIGHT + "Яркий текст")
+
+print(Style.RESET_ALL)
+
+print("\nКомментарии:")
+print("init() - запускает библиотеку colorama")
+print("Fore - меняет цвет текста")
+print("Back - меняет цвет фона")
+print("Style - меняет стиль текста")
